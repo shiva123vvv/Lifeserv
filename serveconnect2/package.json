@@ -1,0 +1,10 @@
+{
+  "name": "lifeserv-serveconnect2",
+  "version": "1.0.0",
+  "description": "Lifeserv serveconnect2 service",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
